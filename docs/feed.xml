@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Denuncia penal contra autoridades del INTA: contaminación, censura y venenos en la sangre</title>
+      <description>Rebelión · Argentina — https://rebelion.org/denuncia-penal-contra-autoridades-del-inta-contaminacion-censura-y-venenos-en-la-sangre/</description>
+      <link>https://rebelion.org/denuncia-penal-contra-autoridades-del-inta-contaminacion-censura-y-venenos-en-la-sangre/</link>
+      <guid isPermaLink="false">537dcbda60145e28</guid>
+      <pubDate>Tue, 01 Dec 2026 00:51:15 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebargentina/episodios/537dcbda60145e28.mp3" length="4724928" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Nuevo paro de las universidades nacionales</title>
       <description>Rebelión · Argentina — https://rebelion.org/nuevo-paro-de-las-universidades-nacionales/</description>
       <link>https://rebelion.org/nuevo-paro-de-las-universidades-nacionales/</link>
@@ -318,14 +326,6 @@
       <guid isPermaLink="false">0d9d6c2ee798b978</guid>
       <pubDate>Sat, 24 Oct 2026 15:18:10 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebargentina/episodios/0d9d6c2ee798b978.mp3" length="3307968" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>La ira y la esperanza frente al Congreso</title>
-      <description>Rebelión · Argentina — https://rebelion.org/la-ira-y-la-esperanza-frente-al-congreso/</description>
-      <link>https://rebelion.org/la-ira-y-la-esperanza-frente-al-congreso/</link>
-      <guid isPermaLink="false">6ae24bd3f13f7f61</guid>
-      <pubDate>Sat, 24 Oct 2026 15:17:41 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebargentina/episodios/6ae24bd3f13f7f61.mp3" length="5246928" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
