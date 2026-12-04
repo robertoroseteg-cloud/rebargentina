@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Gobierno en crisis y oposición inoperante</title>
+      <description>Rebelión · Argentina — https://rebelion.org/gobierno-en-crisis-y-oposicion-inoperante/</description>
+      <link>https://rebelion.org/gobierno-en-crisis-y-oposicion-inoperante/</link>
+      <guid isPermaLink="false">7afd7833d4158f47</guid>
+      <pubDate>Fri, 04 Dec 2026 20:14:31 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebargentina/episodios/7afd7833d4158f47.mp3" length="4631760" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Denuncia penal contra autoridades del INTA: contaminación, censura y venenos en la sangre</title>
       <description>Rebelión · Argentina — https://rebelion.org/denuncia-penal-contra-autoridades-del-inta-contaminacion-censura-y-venenos-en-la-sangre/</description>
       <link>https://rebelion.org/denuncia-penal-contra-autoridades-del-inta-contaminacion-censura-y-venenos-en-la-sangre/</link>
@@ -318,14 +326,6 @@
       <guid isPermaLink="false">343f0c2adf80a6f1</guid>
       <pubDate>Sun, 25 Oct 2026 15:26:13 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebargentina/episodios/343f0c2adf80a6f1.mp3" length="10870128" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Ocho bancas vacías y una plaza gaseada</title>
-      <description>Rebelión · Argentina — https://rebelion.org/ocho-bancas-vacias-y-una-plaza-gaseada/</description>
-      <link>https://rebelion.org/ocho-bancas-vacias-y-una-plaza-gaseada/</link>
-      <guid isPermaLink="false">0d9d6c2ee798b978</guid>
-      <pubDate>Sat, 24 Oct 2026 15:18:10 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebargentina/episodios/0d9d6c2ee798b978.mp3" length="3307968" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
