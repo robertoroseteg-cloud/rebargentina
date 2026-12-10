@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Milei, lo que mata es la realidad</title>
+      <description>Rebelión · Argentina — https://rebelion.org/milei-lo-que-mata-es-la-realidad/</description>
+      <link>https://rebelion.org/milei-lo-que-mata-es-la-realidad/</link>
+      <guid isPermaLink="false">7588444c81fcef55</guid>
+      <pubDate>Thu, 10 Dec 2026 02:10:15 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebargentina/episodios/7588444c81fcef55.mp3" length="3248784" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>La pedagogía de la calle: una de «trapitos»</title>
       <description>Rebelión · Argentina — https://rebelion.org/la-pedagogia-de-la-calle-una-de-trapitos/</description>
       <link>https://rebelion.org/la-pedagogia-de-la-calle-una-de-trapitos/</link>
@@ -318,14 +326,6 @@
       <guid isPermaLink="false">6661ad984b5bf4c0</guid>
       <pubDate>Sun, 25 Oct 2026 15:28:30 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebargentina/episodios/6661ad984b5bf4c0.mp3" length="3022704" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Acá venimos a imaginar el futuro</title>
-      <description>Rebelión · Argentina — https://rebelion.org/aca-venimos-a-imaginar-el-futuro/</description>
-      <link>https://rebelion.org/aca-venimos-a-imaginar-el-futuro/</link>
-      <guid isPermaLink="false">7389822af50c989a</guid>
-      <pubDate>Sun, 25 Oct 2026 15:27:47 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebargentina/episodios/7389822af50c989a.mp3" length="6407424" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
