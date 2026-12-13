@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Algo más sobre la soberanía argentina</title>
+      <description>Rebelión · Argentina — https://rebelion.org/algo-mas-sobre-la-soberania-argentina/</description>
+      <link>https://rebelion.org/algo-mas-sobre-la-soberania-argentina/</link>
+      <guid isPermaLink="false">37d9f46f80005635</guid>
+      <pubDate>Sun, 13 Dec 2026 03:45:00 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebargentina/episodios/37d9f46f80005635.mp3" length="3556656" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>El Plenario de Secretarías Generales de CONADU Histórica resolvió no tomar exámenes universitarios en diciembre</title>
       <description>Rebelión · Argentina — https://rebelion.org/el-plenario-de-secretarias-generales-de-conadu-historica-resolvio-no-tomar-examenes-universitarios-en-diciembre/</description>
       <link>https://rebelion.org/el-plenario-de-secretarias-generales-de-conadu-historica-resolvio-no-tomar-examenes-universitarios-en-diciembre/</link>
@@ -318,14 +326,6 @@
       <guid isPermaLink="false">e062b1d2aebe8924</guid>
       <pubDate>Thu, 29 Oct 2026 17:57:11 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebargentina/episodios/e062b1d2aebe8924.mp3" length="5623344" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Docentes universitarios anunciaron un nuevo paro nacional y de maestros en la PBA</title>
-      <description>Rebelión · Argentina — https://rebelion.org/docentes-universitarios-anunciaron-un-nuevo-paro-nacional-y-de-maestros-en-la-pba/</description>
-      <link>https://rebelion.org/docentes-universitarios-anunciaron-un-nuevo-paro-nacional-y-de-maestros-en-la-pba/</link>
-      <guid isPermaLink="false">0c3b1af0dc336c5f</guid>
-      <pubDate>Thu, 29 Oct 2026 17:55:00 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebargentina/episodios/0c3b1af0dc336c5f.mp3" length="2672496" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
