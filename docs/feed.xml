@@ -8,6 +8,30 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>¿Paro o almuerzo extendido?</title>
+      <description>Rebelión · Argentina — https://rebelion.org/el-oficialismo-consiguio-el-dictamen-de-mayoria-del-presupuesto-2027-en-el-senado/</description>
+      <link>https://rebelion.org/el-oficialismo-consiguio-el-dictamen-de-mayoria-del-presupuesto-2027-en-el-senado/</link>
+      <guid isPermaLink="false">f78dcdf3699b76d3</guid>
+      <pubDate>Fri, 18 Dec 2026 17:26:29 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebargentina/episodios/f78dcdf3699b76d3.mp3" length="23497488" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>La familia judicial en el gobierno de Milei</title>
+      <description>Rebelión · Argentina — https://rebelion.org/la-familia-judicial-en-el-gobierno-de-milei/</description>
+      <link>https://rebelion.org/la-familia-judicial-en-el-gobierno-de-milei/</link>
+      <guid isPermaLink="false">9d2d93a24083c3ce</guid>
+      <pubDate>Fri, 18 Dec 2026 17:20:02 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebargentina/episodios/9d2d93a24083c3ce.mp3" length="11835648" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Cómo la Argentina abrió un frente de conflicto con el Reino Unido</title>
+      <description>Rebelión · Argentina — https://rebelion.org/como-la-argentina-abrio-un-frente-de-conflicto-con-el-reino-unido/</description>
+      <link>https://rebelion.org/como-la-argentina-abrio-un-frente-de-conflicto-con-el-reino-unido/</link>
+      <guid isPermaLink="false">89f6a9cf7e21ba5c</guid>
+      <pubDate>Fri, 18 Dec 2026 17:16:27 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebargentina/episodios/89f6a9cf7e21ba5c.mp3" length="4158000" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>La doble estafa de Milei con el Banco Central</title>
       <description>Rebelión · Argentina — https://rebelion.org/la-doble-estafa-de-milei-con-el-banco-central/</description>
       <link>https://rebelion.org/la-doble-estafa-de-milei-con-el-banco-central/</link>
@@ -302,30 +326,6 @@
       <guid isPermaLink="false">bdb7458973e8aa3f</guid>
       <pubDate>Wed, 04 Nov 2026 19:15:18 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebargentina/episodios/bdb7458973e8aa3f.mp3" length="4474656" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>No queremos sobrevivir al neoliberalismo genocida, queremos una transformación cooperativa de la sociedad argentina</title>
-      <description>Rebelión · Argentina — https://rebelion.org/no-queremos-sobrevivir-al-neoliberalismo-genocida-queremos-una-transformacion-cooperativa-de-la-sociedad-argentina/</description>
-      <link>https://rebelion.org/no-queremos-sobrevivir-al-neoliberalismo-genocida-queremos-una-transformacion-cooperativa-de-la-sociedad-argentina/</link>
-      <guid isPermaLink="false">0397e8d350527626</guid>
-      <pubDate>Mon, 02 Nov 2026 21:18:33 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebargentina/episodios/0397e8d350527626.mp3" length="1705968" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Educación: el protocolo de la sospecha y la desposesión pedagógica</title>
-      <description>Rebelión · Argentina — https://rebelion.org/educacion-el-protocolo-de-la-sospecha-y-la-desposesion-pedagogica/</description>
-      <link>https://rebelion.org/educacion-el-protocolo-de-la-sospecha-y-la-desposesion-pedagogica/</link>
-      <guid isPermaLink="false">68ccc17602ab8e42</guid>
-      <pubDate>Mon, 02 Nov 2026 21:18:06 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebargentina/episodios/68ccc17602ab8e42.mp3" length="9458352" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>La izquierda necesita la mayor lucidez</title>
-      <description>Rebelión · Argentina — https://rebelion.org/la-izquierda-necesita-la-mayor-lucidez/</description>
-      <link>https://rebelion.org/la-izquierda-necesita-la-mayor-lucidez/</link>
-      <guid isPermaLink="false">1194bc9ce22c80f3</guid>
-      <pubDate>Sat, 31 Oct 2026 16:43:58 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebargentina/episodios/1194bc9ce22c80f3.mp3" length="5517072" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
