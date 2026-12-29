@@ -1,5 +1,32 @@
 [
   {
+    "id": "f075c0a0c3904e6a",
+    "titulo": "El avance silencioso del Congreso sobre las patentes y semillas en Argentina",
+    "fuente": "Rebelión · Argentina",
+    "enlace": "https://rebelion.org/el-avance-silencioso-del-congreso-sobre-las-patentes-y-semillas-en-argentina/",
+    "archivo": "f075c0a0c3904e6a.mp3",
+    "bytes": 3499056,
+    "timestamp": 1798573018
+  },
+  {
+    "id": "9c5b75a629c0c030",
+    "titulo": "Complicidad legislativa: diputados y senadores al servicio del extractivismo",
+    "fuente": "Rebelión · Argentina",
+    "enlace": "https://rebelion.org/complicidad-legislativa-diputados-y-senadores-al-servicio-del-extractivismo/",
+    "archivo": "9c5b75a629c0c030.mp3",
+    "bytes": 6930000,
+    "timestamp": 1798572926
+  },
+  {
+    "id": "1560d5d0fe14a65a",
+    "titulo": "Kicillof se consolidó en 2026 como rival de Milei y expandió sus fronteras",
+    "fuente": "Rebelión · Argentina",
+    "enlace": "https://rebelion.org/kicillof-se-consolido-en-2026-como-rival-de-milei-y-expandio-sus-fronteras/",
+    "archivo": "1560d5d0fe14a65a.mp3",
+    "bytes": 2543040,
+    "timestamp": 1798572754
+  },
+  {
     "id": "02bd3ca18d771b33",
     "titulo": "Presupuesto universitario: Habrá un aumento salarial del 30% a partir de enero",
     "fuente": "Rebelión · Argentina",
@@ -331,32 +358,5 @@
     "archivo": "50c2458af3dff127.mp3",
     "bytes": 3724128,
     "timestamp": 1794424148
-  },
-  {
-    "id": "823b240c96e87e52",
-    "titulo": "Trabajadores argentinos afectados por el cierre del Banco paraguayo Ueno se suman a los despidos y suspensiones de la última quincena",
-    "fuente": "Rebelión · Argentina",
-    "enlace": "https://rebelion.org/trabajadores-argentinos-afectados-por-el-cierre-del-banco-paraguayo-ueno-se-suman-a-los-despidos-y-suspensiones-de-la-ultima-quincena/",
-    "archivo": "823b240c96e87e52.mp3",
-    "bytes": 22787136,
-    "timestamp": 1794338417
-  },
-  {
-    "id": "f674a8e9bd455837",
-    "titulo": "En Argentina se utilizan 167 agrotóxicos prohibidos en otros países",
-    "fuente": "Rebelión · Argentina",
-    "enlace": "https://rebelion.org/en-argentina-se-utilizan-167-agrotoxicos-prohibidos-en-otros-paises/",
-    "archivo": "f674a8e9bd455837.mp3",
-    "bytes": 7155072,
-    "timestamp": 1794261465
-  },
-  {
-    "id": "114edb14294344ca",
-    "titulo": "Jorge Macri persigue a los trabajadores de la Ciudad",
-    "fuente": "Rebelión · Argentina",
-    "enlace": "https://rebelion.org/jorge-macri-persigue-a-los-trabajadores-de-la-ciudad/",
-    "archivo": "114edb14294344ca.mp3",
-    "bytes": 14737680,
-    "timestamp": 1794261328
   }
 ]
