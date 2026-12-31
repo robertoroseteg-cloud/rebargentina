@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>¡Argentinos, a las urnas!</title>
+      <description>Rebelión · Argentina — https://rebelion.org/argentinos-a-las-urnas/</description>
+      <link>https://rebelion.org/argentinos-a-las-urnas/</link>
+      <guid isPermaLink="false">fedc4cdff35577d8</guid>
+      <pubDate>Thu, 31 Dec 2026 19:26:27 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebargentina/episodios/fedc4cdff35577d8.mp3" length="1757952" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Un acuerdo de subordinación a Estados Unidos</title>
+      <description>Rebelión · Argentina — https://rebelion.org/un-acuerdo-de-subordinacion-a-estados-unidos/</description>
+      <link>https://rebelion.org/un-acuerdo-de-subordinacion-a-estados-unidos/</link>
+      <guid isPermaLink="false">93970710d63350be</guid>
+      <pubDate>Thu, 31 Dec 2026 19:25:55 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebargentina/episodios/93970710d63350be.mp3" length="3080448" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>El avance silencioso del Congreso sobre las patentes y semillas en Argentina</title>
       <description>Rebelión · Argentina — https://rebelion.org/el-avance-silencioso-del-congreso-sobre-las-patentes-y-semillas-en-argentina/</description>
       <link>https://rebelion.org/el-avance-silencioso-del-congreso-sobre-las-patentes-y-semillas-en-argentina/</link>
@@ -310,22 +326,6 @@
       <guid isPermaLink="false">52f7555cad0d9cc8</guid>
       <pubDate>Mon, 16 Nov 2026 21:31:18 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebargentina/episodios/52f7555cad0d9cc8.mp3" length="1743120" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>«La ley argentina establece que todo pedido de extradición de un refugiado debe ser rechazado»</title>
-      <description>Rebelión · Argentina — https://rebelion.org/la-ley-argentina-establece-que-todo-pedido-de-extradicion-de-un-refugiado-debe-ser-rechazado/</description>
-      <link>https://rebelion.org/la-ley-argentina-establece-que-todo-pedido-de-extradicion-de-un-refugiado-debe-ser-rechazado/</link>
-      <guid isPermaLink="false">6f43c442843052f7</guid>
-      <pubDate>Sat, 14 Nov 2026 17:34:03 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebargentina/episodios/6f43c442843052f7.mp3" length="2544192" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Un mundo conmovido, un país sin rumbo claro</title>
-      <description>Rebelión · Argentina — https://rebelion.org/un-mundo-conmovido-un-pais-sin-rumbo-claro/</description>
-      <link>https://rebelion.org/un-mundo-conmovido-un-pais-sin-rumbo-claro/</link>
-      <guid isPermaLink="false">50c2458af3dff127</guid>
-      <pubDate>Wed, 11 Nov 2026 19:09:08 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebargentina/episodios/50c2458af3dff127.mp3" length="3724128" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
